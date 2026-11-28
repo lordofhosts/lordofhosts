@@ -2231,8 +2231,8 @@ takes a right uphill, closing in
 &nbsp; on the Hood.  
 wraps around left, up another hill,  
 &nbsp; a church on left.  
-gets to Swasey Feild.  
-walks the feild edge, ballparks on  
+gets to Swasey Field.  
+walks the field edge, ballparks on  
 &nbsp; left.  
 climbs up a fortyfive degree  
 &nbsp; inclinehill, grass and dirt.  
@@ -2304,7 +2304,7 @@ elevator and works it to bring him
 up floors as he pleases. He studies.  
 &nbsp;  
 Nick has too much craft done in  
-nonmaterial feilds. What Nick knows  
+nonmaterial fields. What Nick knows  
 not will be made to offset his  
 presence.  
 &nbsp;  
