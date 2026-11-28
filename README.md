@@ -1076,7 +1076,7 @@ the Lord's ward: my Moonroom.
 &nbsp;  
 I walkback Washington, and turn left  
 into the Hood. When I get to the  
-foodbank in the Hood, not only do I  
+food bank in the Hood, not only do I  
 get a foodbag bigger than the one  
 from the Center, the lady tells me  
 that they have coats too! I end up  
